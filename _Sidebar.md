@@ -1,4 +1,4 @@
-## Home
+## [HOME](https://github.com/pallrun/leikjaforritun/wiki)
 
 * ### [verkefni1](https://github.com/pallrun/leikjaforritun/wiki/verkefni1)
 
