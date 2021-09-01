@@ -1,4 +1,4 @@
-verkefni1.
+### verkefni1.
 
 * Hvað er leikjavél?
 
@@ -12,11 +12,11 @@ verkefni1.
 
 * Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity:
 
->     Scene view
->     Game view
->     Project
->     Hierarchy
->     Inspector
+>     Scene view =
+>     Game view  =
+>     Project    =
+>     Hierarchy  =
+>     Inspector  =
 
 ***
 
