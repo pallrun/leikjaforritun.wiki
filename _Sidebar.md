@@ -5,3 +5,5 @@
 * ### [verkefni2](https://github.com/pallrun/leikjaforritun/wiki/verkefni2)
 
 * ### [verkefni3](https://github.com/pallrun/leikjaforritun/wiki/verkefni3)
+
+* ### [verkefni5](https://github.com/pallrun/leikjaforritun/wiki/verkefni5)
